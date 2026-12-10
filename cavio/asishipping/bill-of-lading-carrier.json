@@ -2,13 +2,69 @@
   "@context": {
     "@version": 1.1,
     "@protected": true,
-    "BillOfLadingCarrier": {
-      "@id": "https://example.com/terms#BillOfLadingCarrier",
+
+    "ASIShippingEBL": {
+      "@id": "https://example.com/terms#ASIShippingBillOfLading",
       "@type": "@id",
       "@context": {
         "@protected": true,
+
         "blNumber": {
           "@id": "https://example.com/terms#blNumber"
+        },
+        "shipperAddress": {
+          "@id": "https://example.com/terms#shipperAddress",
+          "@container": "@set"
+        },
+        "consigneeAddress": {
+          "@id": "https://example.com/terms#consigneeAddress",
+          "@container": "@set"
+        },
+        "notifyPartyAddress": {
+          "@id": "https://example.com/terms#notifyPartyAddress",
+          "@container": "@set"
+        },
+        "vessel": {
+          "@id": "https://example.com/terms#vessel"
+        },
+        "voyageNumber": {
+          "@id": "https://example.com/terms#voyageNumber"
+        },
+        "portLoading": {
+          "@id": "https://example.com/terms#portLoading"
+        },
+        "portDischarge": {
+          "@id": "https://example.com/terms#portDischarge"
+        },
+        "placeReceipt": {
+          "@id": "https://example.com/terms#placeReceipt"
+        },
+        "placeDelivery": {
+          "@id": "https://example.com/terms#placeDelivery"
+        },
+        "numberOfOriginal": {
+          "@id": "https://example.com/terms#numberOfOriginal"
+        },
+        "totalNoOfPackagesInWords": {
+          "@id": "https://example.com/terms#totalNoOfPackagesInWords"
+        },
+        "prepaidAt": {
+          "@id": "https://example.com/terms#prepaidAt"
+        },
+        "payableAt": {
+          "@id": "https://example.com/terms#payableAt"
+        },
+        "dateOfIssueBL": {
+          "@id": "https://example.com/terms#dateOfIssueBL"
+        },
+        "placeOfIssueBL": {
+          "@id": "https://example.com/terms#placeOfIssueBL"
+        },
+        "ladenDate": {
+          "@id": "https://example.com/terms#ladenDate"
+        },
+        "ladenBy": {
+          "@id": "https://example.com/terms#ladenBy"
         }
       }
     }
